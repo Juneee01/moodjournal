@@ -1,4 +1,5 @@
 # Mood Journal
+**Live Demo:** https://junemoodjournal.freedev.app
 
 A calm, private, mobile-friendly mood tracker and daily reflection journal built with PHP, MySQL, and vanilla JavaScript.
 
